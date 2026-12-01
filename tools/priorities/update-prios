@@ -80,8 +80,12 @@ def main():
         held = ad_int(ad, "HeldJobs", 0) * HELD_JOB_PENALTY_MULTIPLIER
         factor += held
 
-        if ad["Name"] == "group_opportunistic.xenon.ravindran@ap23.uc.osg-htc.org":
-            factor = 500
+        #if ad["Name"] == "group_opportunistic.xenon.ravindran@ap23.uc.osg-htc.org":
+        #    factor = 500
+
+        # 12/1/26 - rynge - debugging redtop fairshare
+        if ad["Name"] == "group_opportunistic.REDTOP.corrado.gatto@ap43.uw.osg-htc.org":
+            factor = 1000
 
         # upper/lower limits on the adjustments
         factor = min(factor, MAX_PRIORITY_FACTOR)
