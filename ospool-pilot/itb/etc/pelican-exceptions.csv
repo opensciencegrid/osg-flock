@@ -17,6 +17,6 @@ USD-Lawrence,98,debugging
 # https://support.opensciencegrid.org/a/tickets/81275
 GWU-Viper,90,limited due to transfer failures
 
-# LSU Health Sciences Center New Orleans Tigerfish: Tim C., 20 Nov 2026 - CA certs, >80% transfer failures
+# LSU Health Sciences Center New Orleans Tigerfish: Tim C., 20 Nov 2026 - CA certs, semi-permanent
 # https://support.opensciencegrid.org/a/tickets/85806
-LSUHSC-Tigerfish,100,temporarily disable until CA certs updated
+LSUHSC-Tigerfish,100,disabled until move to new cluster
