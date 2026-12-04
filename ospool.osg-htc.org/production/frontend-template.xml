@@ -212,7 +212,8 @@
             <factory query_expr='FactoryType == "production" &amp;&amp;
                                  (stringListMember("OSGVO", GLIDEIN_Supported_VOs) || stringListMember("OSGVO_MULTICORE", GLIDEIN_Supported_VOs)) &amp;&amp; 
                                  !regexp("project_id", GLIDEIN_SupportedAuthenticationMethod) &amp;&amp;
-                                 (GLIDEIN_REQUIRE_VOMS =!= "True")'>
+                                 (GLIDEIN_REQUIRE_VOMS =!= "True") &amp;&amp;
+                                 !(stringListMember(GLIDEIN_ResourceName, "CHTC-Spark-CE1"))'>
                <match_attrs>
                </match_attrs>
                <collectors>
