@@ -6,6 +6,6 @@
 
 # recent ca certificates - some sites are not updating often enough.
 tar xzf client/certs.tar.gz
-export SSL_CERT_DIR="$PWD/certs"
-echo "Configured CA certifcates to SSL_CERT_DIR=$SSL_CERT_DIR"
+export SSL_CERT_FILE="$PWD/certs/ca-bundle.crt"
+echo "Configured CA certifcates to SSL_CERT_FILE=$SSL_CERT_FILE"
 
