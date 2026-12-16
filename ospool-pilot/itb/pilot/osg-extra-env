@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# This script will be sourced early in the glidein startup process.
+# Use it to add extra environment variables needed by other parts
+# of the glidein.
+
+# recent ca certificates - some sites are not updating often enough.
+tar xzf client/certs.tar.gz
+export SSL_CERT_DIR="$PWD/certs"
+echo "Configured CA certifcates to SSL_CERT_DIR=$SSL_CERT_DIR"
+

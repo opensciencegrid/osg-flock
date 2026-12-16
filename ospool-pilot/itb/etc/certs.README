@@ -1,0 +1,5 @@
+Create the certs.tar.gz on a fully updated EL9 machine,
+from the system /etc/ssl/certs, with dereferencing of symlinks.
+Example:
+
+(cd /etc/ssl && tar czh certs) >certs.tar.gz
