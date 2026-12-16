@@ -414,7 +414,7 @@
        </file>
 
        <!-- OSG extra env (sourced early), updated ca certs -->
-       <file absfname="/opt/osg-flock/ospool-pilot/itb/etc/certs.tar.gz" after_entry="False" after_group="False" const="True" executable="False" period="0" prefix="NOPREFIX" untar="False" wrapper="False">
+       <file absfname="/opt/osg-flock/ospool-pilot/itb/etc/cacert.pem" after_entry="False" after_group="False" const="True" executable="False" period="0" prefix="NOPREFIX" untar="False" wrapper="False">
           <untar_options cond_attr="TRUE"/>
        </file>
        <file absfname="/opt/osg-flock/ospool-pilot/itb/pilot/osg-extra-env" type="run:source" after_entry="False" after_group="False" const="True" executable="True" period="0" prefix="NOPREFIX" untar="False" wrapper="False">

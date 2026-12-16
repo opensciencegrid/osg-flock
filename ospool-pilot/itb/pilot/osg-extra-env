@@ -5,7 +5,10 @@
 # of the glidein.
 
 # recent ca certificates - some sites are not updating often enough.
-tar xzf client/certs.tar.gz
-export SSL_CERT_FILE="$PWD/certs/ca-bundle.crt"
-echo "Configured CA certifcates to SSL_CERT_FILE=$SSL_CERT_FILE"
+if [ -e client/cacert.pem ]; then
+    export SSL_CERT_FILE="$PWD/client/cacert.pem"
+    echo "Configured CA certifcates to SSL_CERT_FILE=$SSL_CERT_FILE"
+else
+    export "Expected client/cacert.pem is missing - using system CA certs"
+fi
 

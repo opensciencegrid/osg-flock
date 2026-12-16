@@ -1,0 +1,5 @@
+Use the Mozilla ca-certs bundle downloaded from curl.se:
+
+curl --etag-compare etag.txt --etag-save etag.txt --remote-name https://curl.se/ca/cacert.pem
+rm etag.txt
+
