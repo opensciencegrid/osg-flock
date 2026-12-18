@@ -1,0 +1,14 @@
+#!/bin/bash
+
+# This script will be sourced early in the glidein startup process.
+# Use it to add extra environment variables needed by other parts
+# of the glidein.
+
+# recent ca certificates - some sites are not updating often enough.
+if [ -e client/cacert.pem ]; then
+    export SSL_CERT_FILE="$PWD/client/cacert.pem"
+    echo "Configured CA certifcates to SSL_CERT_FILE=$SSL_CERT_FILE"
+else
+    export "Expected client/cacert.pem is missing - using system CA certs"
+fi
+
